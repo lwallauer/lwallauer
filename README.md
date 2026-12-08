@@ -22,9 +22,9 @@ Também toco a **Informático Floripa**, suporte técnico e serviços de TI em F
 
 | Projeto | O que é |
 |---|---|
-| [**MNIST V2**](https://wallauer.dev) | Classificador de dígitos com FastAPI, MLOps e RAG. |
-| [**Visualizador de exportação do WhatsApp**](https://wallauer.dev) | Ferramenta web para ler e navegar exportações de conversas. |
-| [**Music Car**](https://github.com/lwallauer/Music_Car) | O cliente escolhe 2 músicas durante a viagem. |
+| | [**MNIST V2**](https://github.com/lwallauer/sctec-mnist-modulo2-api) | Classificador de dígitos com FastAPI, MLOps e RAG. |
+| | [**Visualizador de exportação do WhatsApp**](https://github.com/lwallauer/whatsapp-export-viewer) | Leitura e navegação de exportações de conversas, 100% local no navegador (LGPD). |
+| [**Music Car**](https://github.com/lwallauer/Music_Car) | Web app via QR Code para passageiros de Uber/99 escolherem músicas — experiência premium na viagem. |
 | [**VLT Metropolitano**](https://github.com/lwallauer/vlt-metropolitano) | Projeto estruturado do VLT da Grande Florianópolis. |
 
 ## 🧠 Stack
@@ -57,11 +57,9 @@ Também toco a **Informático Floripa**, suporte técnico e serviços de TI em F
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lwallauer&show_icons=true&hide_border=true&locale=pt_BR" alt="Estatísticas do GitHub" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lwallauer&layout=compact&hide_border=true&langs_count=6&locale=pt_BR" alt="Linguagens mais usadas" height="165"/>
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=lwallauer&show_icons=true&hide_border=true" alt="Estatísticas do GitHub" height="165"/>
+  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=lwallauer&layout=compact&hide_border=true&langs_count=6" alt="Linguagens mais usadas" height="165"/>
 </p>
 
-<div align="center">
 
 [![Wallauer.dev](https://img.shields.io/badge/Portf%C3%B3lio-wallauer.dev-0ea5e9?style=for-the-badge&logo=aboutdotme&logoColor=white)](https://wallauer.dev)
-
