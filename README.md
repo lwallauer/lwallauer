@@ -22,8 +22,8 @@ Também toco a **Informático Floripa**, suporte técnico e serviços de TI em F
 
 | Projeto | O que é |
 |---|---|
-| | [**MNIST V2**](https://github.com/lwallauer/sctec-mnist-modulo2-api) | Classificador de dígitos com FastAPI, MLOps e RAG. |
-| | [**Visualizador de exportação do WhatsApp**](https://github.com/lwallauer/whatsapp-export-viewer) | Leitura e navegação de exportações de conversas, 100% local no navegador (LGPD). |
+| [**MNIST V2**](https://github.com/lwallauer/sctec-mnist-modulo2-api) | Classificador de dígitos com FastAPI, MLOps e RAG. |
+| [**Visualizador de exportação do WhatsApp**](https://github.com/lwallauer/whatsapp-export-viewer) | Leitura e navegação de exportações de conversas, 100% local no navegador (LGPD). |
 | [**Music Car**](https://github.com/lwallauer/Music_Car) | Web app via QR Code para passageiros de Uber/99 escolherem músicas — experiência premium na viagem. |
 | [**VLT Metropolitano**](https://github.com/lwallauer/vlt-metropolitano) | Projeto estruturado do VLT da Grande Florianópolis. |
 
